@@ -29,3 +29,6 @@ Thumbs.db
 .vercel/
 # design capture harness: saved browser sessions
 scripts/design-shots/.auth/
+
+# graphify knowledge graph (local, regenerated)
+graphify-out/
